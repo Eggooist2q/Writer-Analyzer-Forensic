@@ -1,0 +1,10 @@
+:root{--navy:#0F1E3D;--blue:#2F6FED;--gray:#F1F3F7;}
+section[data-testid="stSidebar"]{background:var(--navy);}
+section[data-testid="stSidebar"] *{color:#E8ECF5 !important;}
+h1,h2,h3{color:var(--navy);}
+.card{background:#fff;border:1px solid #E3E7EF;border-radius:12px;padding:16px 18px;margin-bottom:10px;}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:.82rem;font-weight:600;}
+.b-low{background:#E6F6EC;color:#1E7B3A}.b-mid{background:#FFF5D6;color:#8A6500}.b-high{background:#FDE7E7;color:#A61B1B}.b-none{background:#ECEFF4;color:#4A5568}
+.para{border-left:4px solid #E3E7EF;padding:6px 12px;margin:6px 0;background:#fff;border-radius:4px;}
+.para.p-rendah{border-left-color:#E8C547}.para.p-sedang{border-left-color:#F08A24}.para.p-tinggi{border-left-color:#D93636}
+.small{font-size:.82rem;color:#5A6478}
